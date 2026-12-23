@@ -14,18 +14,10 @@ int enA = D5;
 int in1 = D6;
 int in2 = D7;
 
-
-
 #include <ESP8266WiFi.h>
 #include <FirebaseESP8266.h>
 
-#define WIFI_SSID "Gatloo"
-#define WIFI_PASSWORD "17121972"
-#define USER_EMAIL "priyeshbhawsar15@gmail.com"
-#define USER_PASSWORD "123456778"
-#define FIREBASE_HOST "https://gardener-2c47a-default-rtdb.firebaseio.com"
-#define API_KEY "AIzaSyDjXf1DKnn_TV5Ay6VmXfOAyAtvEo1EjQU"
-#define FIREBASE_AUTH "vSdnQ5L8qdcqq9rc377gCGfBJ8Geuq7fxkrMbuK0"
+#include "secrets.h"
 
 FirebaseData fbdo;
 FirebaseAuth auth;
